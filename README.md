@@ -1,17 +1,21 @@
-### 게임 클라이언트 프로그래머 (게임플레이·콘텐츠)
+### 게임 클라이언트 프로그래머
 
-Unreal Engine 5·C++ 게임 클라이언트 프로그래머로, 게임플레이와 콘텐츠 시스템을 주력으로 개발해 왔습니다. 경력 19년 중 언리얼 엔진(UE3·UE5) 약 9년 10개월.
-최근에는 UE5·Dedicated Server 멀티플레이 TPS에서 GAS 기반 원거리 전투(무기 튜닝, 히트스캔, 조준 보조)를 전담했고,
-지금은 그 경험을 살려 무기 튜닝 도구에 Claude를 MCP로 연결하는 개인 프로젝트를 하고 있습니다.
+게임 클라이언트를 19년째 만들고 있고, 그중 약 9년 10개월은 언리얼 엔진(UE3, UE5)을 썼습니다. 주로 게임플레이와 콘텐츠를 맡았습니다.
+
+최근에는 UE5 멀티플레이 TPS에서 원거리 전투를 전담했습니다. GAS와 데디케이티드 서버 환경에서 무기 튜닝, 히트스캔, 조준 보조를 만들었습니다.
+
+지금은 개인 프로젝트로 말로 명령할 수 있는 AI 동료를 만들고 있습니다.
 
 #### 대표 프로젝트
 
 | 프로젝트 | 내용 |
 |---|---|
-| [**LyraTuner**](https://github.com/zslayer-dev/LyraTuner) | UE 5.8 Lyra 무기 수치 튜닝 도구. 기획자가 말한 목표를 C++ 시뮬레이터로 수치화하고, 사람 승인 뒤 적용해 실제 게임(데디 서버)에서 발 단위로 검증. MCP로 Claude와 연결. [시연 영상(5분)](https://youtu.be/ZQ11kVMfMOg) |
-| [**SemanticBrowser**](https://github.com/zslayer-dev/SemanticBrowser) | UE5 프로젝트 에셋을 한국어 문장으로 찾는 SigLIP 2 기반 의미 검색 PoC |
+| [**LyraAgentWingman**](https://github.com/zslayer-dev/LyraAgentWingman) (개발 중) | UE 5.8 Lyra에 AI 동료를 추가하는 플러그인입니다. "거리가 가장 짧은 거점으로 가"처럼 말로 명령하면 LLM이 계획을 세우고, C++에서 검사한 뒤 실행합니다. 지금은 이동 명령까지 됩니다. |
+| [**LyraTuner**](https://github.com/zslayer-dev/LyraTuner) | UE 5.8 Lyra의 무기 수치를 조정하는 도구입니다. 기획자가 원하는 느낌을 말하면 시뮬레이터로 맞는 수치를 찾고, 승인한 값을 데디케이티드 서버에서 직접 쏴 보며 확인합니다. Claude와 MCP로 연결했습니다. [시연 영상(5분)](https://youtu.be/ZQ11kVMfMOg) |
+| [**SemanticBrowser**](https://github.com/zslayer-dev/SemanticBrowser) | UE5 프로젝트의 에셋을 한국어 문장으로 찾는 검색 도구입니다. SigLIP 2로 만든 시험용 버전입니다. |
 
 #### 기술
-C++ · Unreal Engine 5 / 3 · Gameplay Ability System · Dedicated Server · 에디터 툴·자동화 테스트 · MCP·LLM 연동 · Perforce
 
-그 밖의 저장소는 AI 에이전트 서비스 개발자 과정의 학습·과제입니다.
+C++, Unreal Engine 5 / 3, Gameplay Ability System, Dedicated Server, 에디터 툴, 자동화 테스트, MCP와 LLM 연동, Perforce
+
+그 밖의 저장소는 AI 에이전트 서비스 개발자 과정에서 만든 학습용 과제입니다.
